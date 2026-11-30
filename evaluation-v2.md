@@ -37,6 +37,8 @@
 
 기존 세계지도 자료는 **v1**로 남는다. v2 세션에는 `study_version=v2`, 연습에서 고른 감도에는 `selected_sling_sensitivity`를 저장한다. 참가자·라운드·설문은 같은 세션 ID로 연결한다. 연구자 화면과 라운드·설문 CSV에서 버전과 감도를 확인하고, 두 버전을 합쳐 분석하지 않는다. DB 변경은 기존 테이블에 열만 추가하며 기존 행을 삭제하거나 덮어쓰지 않는다.
 
+Sling 경계 동작을 수정한 새 세션은 `config_json.techniqueRevision=edge-slide-1`로 기록한다. 이 버전에서는 대각 이동 중 한 축이 지도 끝에 닿아도 다른 축은 계속 이동한다. 이전 v2 세션은 `initial-v2`로 표시하며 진행 중인 세션은 시작 당시의 경계 동작을 유지한다. **Sling 결과를 분석할 때 두 동작 버전을 섞지 않는다.**
+
 - [참가자 실험](https://scroll-lab-hci-jaemin.aicore2-unist.chatgpt.site/world.html)
 - [연구자 결과·CSV](https://scroll-lab-hci-jaemin.aicore2-unist.chatgpt.site/research)
 
